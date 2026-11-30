@@ -46,7 +46,54 @@ I enjoy turning ideas into real projects, exploring <b>software, 3D, creative te
 <br clear="right">
 
 <div align="center">
-
+<img
+  src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&width=85%"
+  width="85%"
+/>
+  
+<h3 align="left">𝓕𝓮𝓪𝓽𝓾𝓻𝓮𝓭 𝓟𝓻𝓸𝓳𝓮𝓬𝓽𝓼</h3>
+<table> <tr> 
+<!-- 1 --> 
+  <td width="50%" valign="top"> 
+    <b><a href="https://github.com/japcodex/TODO-project-1">📦 Project name 1</a></b>
+    <br> 
+    <img src="https://img.shields.io/badge/status-in%20development-yellow?style=flat-square" alt="in development"/>
+    <br> 
+    <sub>One short line about what it does.</sub><br> <code>▰▰▰▰▰▰▰▱▱▱ 70%</code><br> 
+    <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/> 
+    <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/> 
+  </td> 
+  <!-- 2 --> 
+  <td width="50%" valign="top"> 
+    <b><a href="https://github.com/japcodex/TODO-project-2">🌐 Project name 2</a></b>
+    <br> 
+    <img src="https://img.shields.io/badge/status-completed-brightgreen?style=flat-square" alt="completed"/>
+    <br> 
+    <sub>One short line about what it does.</sub><br> <code>▰▰▰▰▰▰▰▰▰▰ 100%</code><br> 
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> 
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> 
+  </td> </tr> <tr> 
+  <!-- 3 --> 
+   <td width="50%" valign="top"> 
+     <b><a href="https://github.com/japcodex/TODO-project-3">🎮 Project name 3</a></b>
+     <br> 
+     <img src="https://img.shields.io/badge/status-beta-blue?style=flat-square" alt="beta"/>
+     <br> 
+     <sub>One short line about what it does.</sub><br> <code>▰▰▰▰▰▰▰▰▱▱ 80%</code><br> 
+     <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/> 
+     <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#"/> 
+   </td> 
+  <!-- 4 --> 
+    <td width="50%" valign="top"> 
+    <b><a href="https://www.behance.net/julioandrecimarosti">🎨 Design & 3D work</a></b>
+      <br> 
+      <img src="https://img.shields.io/badge/status-ongoing-8A2BE2?style=flat-square" alt="ongoing"/>
+      <br> 
+      <sub>UI design, Blender renders and creative projects.</sub><br> <code>▰▰▰▰▰▱▱▱▱▱ always growing</code><br> 
+      <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender"/> 
+      <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma"/> 
+  </td> </tr> </table>
+  
 <img
   src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&width=85%"
   width="85%"
