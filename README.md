@@ -8,7 +8,7 @@
 
 <img
   src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&width=85%"
-  width="85%"
+  width="8%"
 />
 
 </div>
